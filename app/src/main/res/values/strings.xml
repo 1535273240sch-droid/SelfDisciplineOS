@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MistPulse</string>
+    <string name="widget_large">紫雾灰 · 月度与今日</string>
+    <string name="widget_large_detail">本月主线、今日三件事与近 7 天打卡</string>
+    <string name="widget_compact">紫雾灰 · 今日三件事</string>
+    <string name="widget_compact_detail">紧凑执行卡，轻点圆环即可完成</string>
+    <string name="focus_service">MistPulse 夜间专注</string>
+    <string name="focus_summary">在你设置的夜间时段，提醒你暂时离开所选的娱乐应用。</string>
+    <string name="focus_description">仅在本机比较前台窗口所属应用与自选名单，不读取屏幕内容、输入文字或通知。你可以随时在系统设置中停用此服务。</string>
+    <string name="loading">MistPulse</string>
+</resources>
